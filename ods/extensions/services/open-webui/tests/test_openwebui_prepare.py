@@ -23,8 +23,8 @@ SERVICE = Path(__file__).resolve().parents[1]
 ODS = SERVICE.parents[2]
 SCRIPT = SERVICE / "openwebui-prepare.py"
 WRAPPER = SERVICE / "openwebui-entrypoint.sh"
-PIN = ("ghcr.io/open-webui/open-webui:v0.13.3"
-       "@sha256:46b59158e6558eeb980bc828e0f1b30238ad24d82ed84d5e5eda1dab2a082f14")
+PIN = ("ghcr.io/open-webui/open-webui:v0.14.0"
+       "@sha256:91698f9fdb11b70a07db780f95a1d4dd06ffdfa36a0830424bb0ff4312e12c10")
 
 SPEC = importlib.util.spec_from_file_location("openwebui_prepare", SCRIPT)
 assert SPEC and SPEC.loader
