@@ -1,4 +1,9 @@
 use_default_settings: true
+general:
+  # SearXNG 2026.12.16+ will not register the wikipedia, wikidata and
+  # openstreetmap engines without a contact URL; it is sent to those services
+  # in the User-Agent. Point it at the project page, not a personal address.
+  contact_url: "https://github.com/chrishickman81/ODS"
 server:
   secret_key: "CHANGEME-run-the-installer-to-generate-a-secure-key"
   bind_address: "0.0.0.0"
