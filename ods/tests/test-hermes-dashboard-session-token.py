@@ -17,7 +17,7 @@ import yaml
 
 ROOT = Path(__file__).resolve().parents[1]
 TOKEN_KEY = "HERMES_DASHBOARD_SESSION_TOKEN"
-HERMES_IMAGE = "nousresearch/hermes-agent:v0.23.1@sha256:276d44685c65c0cb2a25f190b63c65c8906f9dc76486fb1c05ae71b5826bda08"
+HERMES_IMAGE = "nousresearch/hermes-agent:v1.0.5@sha256:26b503759c276c8cfee55026e47d3153226f9c82ee6d5eec9c6be4ec4e79588a"
 
 
 def read_env(path: Path) -> dict[str, str]:

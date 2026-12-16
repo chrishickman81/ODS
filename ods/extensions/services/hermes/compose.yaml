@@ -5,7 +5,7 @@ services:
     # Version-pinned upstream image. Override HERMES_AGENT_IMAGE only for
     # deliberate hotfix testing; bumping the default is a review-and-smoke-test
     # pass — see docs/HERMES.md "How to bump the image pin."
-    image: ${HERMES_AGENT_IMAGE:-nousresearch/hermes-agent:v0.23.1@sha256:276d44685c65c0cb2a25f190b63c65c8906f9dc76486fb1c05ae71b5826bda08}
+    image: ${HERMES_AGENT_IMAGE:-nousresearch/hermes-agent:v1.0.5@sha256:26b503759c276c8cfee55026e47d3153226f9c82ee6d5eec9c6be4ec4e79588a}
     entrypoint: ["/opt/hermes/.venv/bin/python", "/opt/hermes/ods-auth-bootstrap.py"]
     container_name: ods-hermes
     restart: unless-stopped
