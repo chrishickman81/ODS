@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
-  "version": "0.23.1",
-  "tag": "v0.23.1",
-  "releaseUrl": "https://github.com/NousResearch/hermes-agent/releases/tag/v0.23.1",
-  "publishedAt": "2026-11-10T01:42:15Z",
-  "sourceCommit": "3b421578588243f920886e6fe79a6faa87ea026e",
-  "image": "nousresearch/hermes-agent:v0.23.1@sha256:276d44685c65c0cb2a25f190b63c65c8906f9dc76486fb1c05ae71b5826bda08",
+  "version": "1.0.5",
+  "tag": "v1.0.5",
+  "releaseUrl": "https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.5",
+  "publishedAt": "2026-12-16T13:28:21Z",
+  "sourceCommit": "e84079c39520fd83a678a41cbeaab2c01dc4c114",
+  "image": "nousresearch/hermes-agent:v1.0.5@sha256:26b503759c276c8cfee55026e47d3153226f9c82ee6d5eec9c6be4ec4e79588a",
   "platformManifests": {
-    "linux/amd64": "sha256:1a355ebc8981a4b72a28f4e47e347ba4f0f172b43dc876e5768d175a07c67b22",
-    "linux/arm64": "sha256:93d3aeceda257c9134ca496670ac801f360c77f7554c692a1239ead4cba87c22"
+    "linux/amd64": "sha256:3d26773251aebe7e8c1be2042b824c0b7502c87312ba78512b17f71993e74539",
+    "linux/arm64": "sha256:b4dcb0ef8a98de7e87c5449c9a70e806a8c8571645da4b16fbf8503e550c6c46"
   },
-  "verification": "Official GitHub release (target_commitish) and Docker registry index queried 2026-11-16; image carries no OCI revision label, so sourceCommit is taken from the GitHub release target. This identity receipt does not assert fleet qualification."
+  "verification": "Official GitHub release (target_commitish) and Docker registry index queried 2026-12-16; image carries no OCI revision label, so sourceCommit is taken from the GitHub release target. This identity receipt does not assert fleet qualification."
 }
